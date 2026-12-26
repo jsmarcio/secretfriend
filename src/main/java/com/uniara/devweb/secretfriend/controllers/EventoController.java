@@ -4,7 +4,6 @@ import com.uniara.devweb.secretfriend.model.Convidado;
 import com.uniara.devweb.secretfriend.model.Evento;
 import com.uniara.devweb.secretfriend.repository.ConvidadoRepository;
 import com.uniara.devweb.secretfriend.repository.EventoRepository;
-import net.bytebuddy.matcher.StringMatcher;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.validation.BindingResult;
@@ -14,8 +13,7 @@ import org.springframework.web.bind.annotation.RequestMethod;
 import org.springframework.web.servlet.ModelAndView;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
-import javax.persistence.GeneratedValue;
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 //Controla os eventos ocorridos
 
